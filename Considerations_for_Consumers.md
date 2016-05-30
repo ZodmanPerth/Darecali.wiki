@@ -55,6 +55,6 @@ January 31, 2017
 
 Notice that the months of February, April, June, September, and November are absent.  For these monthly periods, we say the date recurrence matcher "slips" past the period.
 
-We call this behaviour **Strategies employ slippage**.
+We call this behaviour **slippage**.
 
-[Back to home](../Home.md)
+[Back to home](https://github.com/ZodmanPerth/Darecali/wiki)

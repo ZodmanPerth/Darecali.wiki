@@ -21,6 +21,6 @@ Sequences can be:
 
 # Other topics
 
-* [Considerations for Consumers](ConsiderationsForConsumers.md)
+* [Considerations for Consumers](https://github.com/ZodmanPerth/Darecali/wiki/Considerations_For_Consumers)
 * The Strategy Definition Language - todo
 * Creating a `SequenceController` using the Factory - todo
