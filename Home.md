@@ -22,5 +22,7 @@ Sequences can be:
 # Other topics
 
 * [Considerations for Consumers](https://github.com/ZodmanPerth/Darecali/wiki/Considerations-for-Consumers)
+* [How to use the Factory](https://github.com/ZodmanPerth/Darecali/wiki/How-to-use-the-Factory.md)
 * The Strategy Definition Language - todo
 * Creating a `SequenceController` using the Factory - todo
+* Founder's personal reflections
