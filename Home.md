@@ -25,5 +25,4 @@ Sequences can be:
 * [How to use the Factory](https://github.com/ZodmanPerth/Darecali/wiki/How-to-use-the-Factory)
 * [The Strategy Definition Language](https://github.com/ZodmanPerth/Darecali/wiki/The-Strategy-Definition-Language)
 * Samples - todo
-* Creating a `SequenceController` using the Factory - todo
 * Founder's personal reflections
