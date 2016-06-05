@@ -36,7 +36,7 @@ Alternatively, you can call `Factory.GetStrategyDefinitionUsage()` to proactivel
 
 __Example__
 ```
-//Create a concrete instance of a strategy that recurrs daily
+//Create a concrete instance of a strategy that recurs daily
 var strategy = Factory.CreateStrategy("D");
 ```
 

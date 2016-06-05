@@ -2,7 +2,7 @@
 
 The Strategy Definition Language is the mechanism for defining date recurrence patterns.  
 
-A strategy definition is a simple formatted string containing everything needed to define the way dates recurr.
+A strategy definition is a simple formatted string containing everything needed to define the way dates recur.
 Care has been taken to ensure default values minimise the amount of specification required, balanced with human readibility.
 This results in the additional benefits of simplifying persistence of the recurrence strategy (when required), and simplifying the creation of date streams.
 

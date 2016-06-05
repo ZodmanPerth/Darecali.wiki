@@ -19,7 +19,7 @@ Sequences can be:
 * Terminated after a specified number of occurrences
 * Terminated at either an end date or a number of occurrences, whichever comes first
 
-# Other topics
+# Topics
 
 * [Considerations for Consumers](https://github.com/ZodmanPerth/Darecali/wiki/Considerations-for-Consumers)
 * [How to use the Factory](https://github.com/ZodmanPerth/Darecali/wiki/How-to-use-the-Factory)
