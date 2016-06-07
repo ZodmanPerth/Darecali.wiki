@@ -1,7 +1,8 @@
 # Samples
+<a name="top"/>
+This section contains code samples to show how to use Darecali to get you started and to troubleshoot the syntax.
 
-This section contains code samples to show how to use Darecali and get you started.
-It is organised by recurrence type
+# Table of Contents
 
 ## Recurrence Types
 Daily Types  
@@ -16,11 +17,14 @@ Monthly Types
 [Every _{frequency}_ _{day}_ of every _{n}_ month(s)](#everyfrequencydayofeverynmonths)  
 Yearly Types  
 [Every _{n}_ year(s) on the specified day and month](#everynyearsonthespecifieddayandmonth)  
-[Every _{frequency}_ _{day}_ of every specified month, every _{n}_ years](#everyfrequencedayofeveryspecifiedmontheverynyears)  
+[Every _{frequency}_ _{day}_ of every specified month, every _{n}_ years](#everyfrequencydayofeveryspecifiedmontheverynyears)  
 
-### Terminating a sequence
+## Terminating a sequence
+[Terminating at a specified date](#terminateatdate)  
+[Terminating after a specified number of occurrences](#terminateaftern)  
+[Terminating at either an end date or a number of occurrences, whichever comes first](#terminatefirst)  
 
-todo
+#Samples 
 
 <a name="everyndays"/>
 ## Recur every _{n}_ days
@@ -44,6 +48,10 @@ This yields the following results:
 >10/06/2016    
 >13/06/2016  
 
+[Back to top](#top)
+
+---
+
 <a name="everyweekday"/>
 ## Recur every weekday
 
@@ -66,6 +74,10 @@ This yields the following results:
 >Friday, 10 June 2016  
 >Monday, 13 June 2016  
 
+[Back to top](#top)
+
+---
+
 <a name="everyweekendday"/>
 ## Recur every weekend day
 
@@ -87,6 +99,10 @@ This yields the following results:
 >Sunday, 12 June 2016  
 >Saturday, 18 June 2016  
 >Sunday, 19 June 2016
+
+[Back to top](#top)
+
+---
 
 <a name="everydayeverynweeks"/>
 ## Recur every day, every _{n}_ week(s)
@@ -116,6 +132,10 @@ This yields the following results:
 >Tuesday, 21 June 2016   
 >Wednesday, 22 June 2016   
 
+[Back to top](#top)
+
+---
+
 <a name="everynweeksonspecifieddays"/>
 ## Recur Every _{n}_ week(s) on specified day(s)
 
@@ -141,6 +161,10 @@ This yields the following results:
 >Wednesday, 22 June 2016  
 >Friday, 24 June 2016  
 
+[Back to top](#top)
+
+---
+
 <a name="everynmonthsonspecifieddays"/>
 ## Recur every _{n}_ months on specified days 
 
@@ -163,10 +187,14 @@ This yields the following results:
 >6/02/2017  
 >6/06/2017  
 
+[Back to top](#top)
+
+---
+
 <a name="everyfrequencydayofeverynmonths"/>
 ## Recur every _{frequency} {day}_ of every _{n}_ months 
 
-This example shows a sequence that recurs the last weekday of every month 
+This example shows a sequence that recurs the last weekday of every month. 
 
 ```
 public static void RecurTheLastWeekdayOfEveryMonthSample()
@@ -184,10 +212,14 @@ This yields the following results:
 >Monday, 1 August 2016  
 >Wednesday, 31 August 2016  
 
+[Back to top](#top)
+
+---
+
 <a name="everynyearsonthespecifieddayandmonth"/>
 ## Recur every _{n}_ years on the specified day and month 
 
-This example shows a sequence that recurs every 4 years on the 29th of February
+This example shows a sequence that recurs every 4 years on the 29th of February.
 
 ```
 public static void RecurEvery4YearsOnFebruary29Sample()
@@ -206,10 +238,14 @@ This yields the following results:
 >29/02/2028  
 >29/02/2032  
 
-<a name="everyfrequencedayofeveryspecifiedmontheverynyears"/>
+[Back to top](#top)
+
+---
+
+<a name="everyfrequencydayofeveryspecifiedmontheverynyears"/>
 ## Recur every _{frequency}_ day of every specified month, every _{n}_ years  
 
-This example shows a sequence that recurs 
+This example shows a sequence that recurs every 4th Tuesday of October in every second year.
 
 ```
 public static void RecurEveryFourthTuesdayOfOctoberEverySecondYearTest()
@@ -226,3 +262,115 @@ This yields the following results:
 >Tuesday, 25 October 2016  
 >Tuesday, 23 October 2018  
 >Tuesday, 27 October 2020  
+
+[Back to top](#top)
+
+---
+
+<a name="terminateatdate"/>
+## Terminate at a specified date 
+
+This example shows a sequence that recurs every weekday and terminates on the 1st of July. 
+
+```
+public static void RecurEveryWeekdayUntilTheFirstOfJuly()
+{
+    var startDate = new DateTime(2016, 06, 07);
+    var terminationDate = new DateTime(2016, 07, 01);
+    var controller = Factory.CreateController(startDate, "Dwd", terminationDate);
+    foreach (var date in controller)
+        Console.WriteLine(date.ToLongDateString());
+}
+```
+
+This yields the following results:
+
+>Tuesday, 7 June 2016  
+>Wednesday, 8 June 2016  
+>Thursday, 9 June 2016  
+>Friday, 10 June 2016  
+>Monday, 13 June 2016  
+>Tuesday, 14 June 2016  
+>Wednesday, 15 June 2016  
+>Thursday, 16 June 2016  
+>Friday, 17 June 2016  
+>Monday, 20 June 2016  
+>Tuesday, 21 June 2016  
+>Wednesday, 22 June 2016  
+>Thursday, 23 June 2016  
+>Friday, 24 June 2016  
+>Monday, 27 June 2016  
+>Tuesday, 28 June 2016  
+>Wednesday, 29 June 2016  
+>Thursday, 30 June 2016  
+>Friday, 1 July 2016  
+
+[Back to top](#top)
+
+---
+
+<a name="terminateaftern"/>  
+## Terminates after a specified number of occurrences
+
+This example shows a sequence that recurs every weekday for 7 times. 
+
+```
+public static void RecurEveryWeekday7Times()
+{
+    var startDate = new DateTime(2016, 06, 07);
+    var controller = Factory.CreateController(startDate, "Dwd", numberOfOccurrences: 7);
+    foreach (var date in controller)
+        Console.WriteLine(date.ToLongDateString());
+}
+```
+
+This yields the following results:
+
+>Tuesday, 7 June 2016  
+>Wednesday, 8 June 2016  
+>Thursday, 9 June 2016  
+>Friday, 10 June 2016  
+>Monday, 13 June 2016  
+>Tuesday, 14 June 2016  
+>Wednesday, 15 June 2016  
+
+[Back to top](#top)
+
+---
+
+<a name="terminatefirst"/>  
+## Terminate at first control point (end date or occurrences) 
+
+This example shows a sequence that recurs every weekday and terminates at either the 1st of July or 5 occurrences (whichever comes first).
+
+```
+public static void RecurEveryWeekdayAndTerminateAtTheFirstOfJulyOrAfter15Times()
+{
+    var startDate = new DateTime(2016, 06, 07);
+    var terminationDate = new DateTime(2016, 07, 01);
+    var controller = Factory.CreateController(startDate, "Dwd", terminationDate, 15);
+    foreach (var date in controller)
+        Console.WriteLine(date.ToLongDateString());
+}
+```
+
+This yields the following results:
+
+>Tuesday, 7 June 2016  
+>Wednesday, 8 June 2016  
+>Thursday, 9 June 2016  
+>Friday, 10 June 2016  
+>Monday, 13 June 2016  
+>Tuesday, 14 June 2016  
+>Wednesday, 15 June 2016  
+>Thursday, 16 June 2016  
+>Friday, 17 June 2016  
+>Monday, 20 June 2016  
+>Tuesday, 21 June 2016  
+>Wednesday, 22 June 2016  
+>Thursday, 23 June 2016  
+>Friday, 24 June 2016  
+>Monday, 27 June 2016  
+
+[Back to top](#top)
+[Back to home](https://github.com/ZodmanPerth/Darecali/wiki)
