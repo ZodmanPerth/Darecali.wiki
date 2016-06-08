@@ -27,7 +27,7 @@ Yearly Types
 #Samples 
 
 <a name="everyndays"/>
-## Recur every _{n}_ days
+## Recur every _{n}_ day(s)
 
 This example shows a sequence that recurs every 3 days.
 
@@ -166,7 +166,7 @@ This yields the following results:
 ---
 
 <a name="everynmonthsonspecifieddays"/>
-## Recur every _{n}_ months on specified days 
+## Recur every _{n}_ months on specified day(s) 
 
 This example shows a sequence that recurs on the 6th day of every four months.
 
@@ -192,7 +192,7 @@ This yields the following results:
 ---
 
 <a name="everyfrequencydayofeverynmonths"/>
-## Recur every _{frequency} {day}_ of every _{n}_ months 
+## Recur every _{frequency} {day}_ of every _{n}_ month(s) 
 
 This example shows a sequence that recurs the last weekday of every month. 
 
@@ -372,5 +372,5 @@ This yields the following results:
 >Friday, 24 June 2016  
 >Monday, 27 June 2016  
 
-[Back to top](#top)
+[Back to top](#top)  
 [Back to home](https://github.com/ZodmanPerth/Darecali/wiki)
