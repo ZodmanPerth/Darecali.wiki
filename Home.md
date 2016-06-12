@@ -25,4 +25,4 @@ Sequences can be:
 * [How to use the Factory](https://github.com/ZodmanPerth/Darecali/wiki/How-to-use-the-Factory)
 * [The Strategy Definition Language](https://github.com/ZodmanPerth/Darecali/wiki/The-Strategy-Definition-Language)
 * [Samples](https://github.com/ZodmanPerth/Darecali/wiki/Samples)
-* Founder's personal reflections - todo
+* [The Story of Darecali](The-Story-of-Darecali)
