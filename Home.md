@@ -21,8 +21,8 @@ Sequences can be:
 
 # Topics
 
-* [Considerations for Consumers](https://github.com/ZodmanPerth/Darecali/wiki/Considerations-for-Consumers)
-* [How to use the Factory](https://github.com/ZodmanPerth/Darecali/wiki/How-to-use-the-Factory)
-* [The Strategy Definition Language](https://github.com/ZodmanPerth/Darecali/wiki/The-Strategy-Definition-Language)
-* [Samples](https://github.com/ZodmanPerth/Darecali/wiki/Samples)
+* [Considerations for Consumers](Considerations-for-Consumers)
+* [How to use the Factory](How-to-use-the-Factory)
+* [The Strategy Definition Language](The-Strategy-Definition-Language)
+* [Samples](Samples)
 * [The Story of Darecali](The-Story-of-Darecali)
