@@ -341,7 +341,7 @@ This yields the following results:
 <a name="terminatefirst"/>  
 ## Terminate at first control point (end date or occurrences) 
 
-This example shows a sequence that recurs every weekday and terminates at either the 1st of July or 5 occurrences (whichever comes first).
+This example shows a sequence that recurs every weekday and terminates at either the 1st of July or 15 occurrences (whichever comes first).
 
 ```
 public static void RecurEveryWeekdayAndTerminateAtTheFirstOfJulyOrAfter15Times()
